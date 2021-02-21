@@ -29,3 +29,6 @@ PARTE I
 
 **Palabra clave que indica que se está creando un nuevo objeto.**
 - _New_
+
+
+### EVIDENCIAS DE TRABAJO SEMANA 1
