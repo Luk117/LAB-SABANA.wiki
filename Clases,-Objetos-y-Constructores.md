@@ -33,4 +33,6 @@ PARTE I
 
 ### EVIDENCIAS DE TRABAJO SEMANA 1
 
+Se mueve normalmente el Block a la velocidad solicitada
+
 ![Screenshot 2021-02-20 214215](https://user-images.githubusercontent.com/78616272/108614011-cb81d580-73c4-11eb-9b7d-8a23762c3938.png)
